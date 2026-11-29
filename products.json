@@ -1,5 +1,5 @@
 {
- "collected": "2026-11-28",
+ "collected": "2026-11-29",
  "products": [
   {
    "shop_id": "archiveryu",
@@ -3852,21 +3852,7 @@
    "url": "https://thoughts.ai.kr/product/카프카-essay-겨울-기모-크롭-스웻셔츠-그레이-블루/4752/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-26",
-   "is_new": true,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4751,
-   "name": "카프카 ESSAY 겨울 기모 크롭 스웻셔츠 (블랙)",
-   "price": 47200,
-   "original_price": 49680,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/0e54922ea8d57a14e9b77270db5c4cde.jpg",
-   "url": "https://thoughts.ai.kr/product/카프카-essay-겨울-기모-크롭-스웻셔츠-블랙/4751/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-26",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -3948,20 +3934,6 @@
    "original_price": 22840,
    "image": "https://thoughts.ai.kr/web/product/big/202611/dd3386c4bd7fb507a615a0d63595e539.jpg",
    "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-아이보리/4744/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-19",
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4743,
-   "name": "매들린 비건 스웨이드 빅카라 블라우스 (네이비)",
-   "price": 63400,
-   "original_price": 66730,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/9f90c1f4e06f6c5f33d14c1817d94af1.jpg",
-   "url": "https://thoughts.ai.kr/product/매들린-비건-스웨이드-빅카라-블라우스-네이비/4743/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-19",
    "is_new": false,
@@ -4432,20 +4404,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4699,
-   "name": "엘모 겨울 모달 폴라 티셔츠 (바이올렛 그레이)",
-   "price": 21700,
-   "original_price": 22840,
-   "image": "https://thoughts.ai.kr/web/product/big/202610/e4951b0c7114c289a98d86fc6925f0c3.jpg",
-   "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-바이올렛-그레이/4699/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-10-31",
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 4697,
    "name": "아놀드 R 스탠다드 케이블 니트 (딥 차콜)",
    "price": 43700,
@@ -4484,20 +4442,6 @@
    "first_seen": "2026-10-29",
    "is_new": false,
    "category": "니트·가디건"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4691,
-   "name": "해리 소프트-터치 리브드 티셔츠 (카키 브라운)",
-   "price": 19200,
-   "original_price": 20210,
-   "image": "https://thoughts.ai.kr/web/product/big/202610/e7e7c5e4989a49a2ecf69f2525faf19e.jpg",
-   "url": "https://thoughts.ai.kr/product/해리-소프트-터치-리브드-티셔츠-카키-브라운/4691/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-10-28",
-   "is_new": false,
-   "category": "상의"
   },
   {
    "shop_id": "thoughts",
@@ -7408,7 +7352,7 @@
    "url": "https://thoughts.ai.kr/product/하임-r-보카시-울-니트-풀오버-딥-차콜-free/3949/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-26",
-   "is_new": true,
+   "is_new": false,
    "category": "니트·가디건"
   },
   {
@@ -9346,6 +9290,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4751,
+   "name": "카프카 ESSAY 겨울 기모 크롭 스웻셔츠 (블랙)",
+   "price": 47200,
+   "original_price": 49680,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/0e54922ea8d57a14e9b77270db5c4cde.jpg",
+   "url": "https://thoughts.ai.kr/product/카프카-essay-겨울-기모-크롭-스웻셔츠-블랙/4751/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-26",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4746,
    "name": "베넷 R 투톤 세미 크롭 퍼 자켓 (애쉬 브라운)",
    "price": 165600,
@@ -9356,6 +9314,20 @@
    "first_seen": "2026-11-20",
    "is_new": false,
    "category": "아우터"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4743,
+   "name": "매들린 비건 스웨이드 빅카라 블라우스 (네이비)",
+   "price": 63400,
+   "original_price": 66730,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/9f90c1f4e06f6c5f33d14c1817d94af1.jpg",
+   "url": "https://thoughts.ai.kr/product/매들린-비건-스웨이드-빅카라-블라우스-네이비/4743/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-19",
+   "is_new": false,
+   "category": "상의"
   },
   {
    "shop_id": "thoughts",
@@ -9458,6 +9430,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4699,
+   "name": "엘모 겨울 모달 폴라 티셔츠 (바이올렛 그레이)",
+   "price": 21700,
+   "original_price": 22840,
+   "image": "https://thoughts.ai.kr/web/product/big/202610/e4951b0c7114c289a98d86fc6925f0c3.jpg",
+   "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-바이올렛-그레이/4699/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-10-31",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4698,
    "name": "레이첼 겨울 기모 코듀로이 플레어 팬츠 (블랙)",
    "price": 49200,
@@ -9482,6 +9468,20 @@
    "first_seen": "2026-10-29",
    "is_new": false,
    "category": "하의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4691,
+   "name": "해리 소프트-터치 리브드 티셔츠 (카키 브라운)",
+   "price": 19200,
+   "original_price": 20210,
+   "image": "https://thoughts.ai.kr/web/product/big/202610/e7e7c5e4989a49a2ecf69f2525faf19e.jpg",
+   "url": "https://thoughts.ai.kr/product/해리-소프트-터치-리브드-티셔츠-카키-브라운/4691/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-10-28",
+   "is_new": false,
+   "category": "상의"
   },
   {
    "shop_id": "thoughts",
@@ -20722,7 +20722,7 @@
    "url": "https://jud.co.kr/product/울90-라헬-배색-후드-핸드메이드-코트/3056/category/24/display/1/",
    "soldout": false,
    "first_seen": "2026-11-26",
-   "is_new": true,
+   "is_new": false,
    "category": "아우터"
   },
   {
@@ -27478,8 +27478,8 @@
    "shop_name": "스탠에스티",
    "product_no": 1035,
    "name": "퓨어리 울 머플러",
-   "price": 18000,
-   "original_price": 19000,
+   "price": 19000,
+   "original_price": null,
    "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20261126/de3e32d4fc5eb1bed31a4a067aa47c20.gif",
    "url": "https://stanst.kr/product/퓨어리-울-머플러/1035/category/57/display/1/",
    "soldout": false,
@@ -27492,8 +27492,8 @@
    "shop_name": "스탠에스티",
    "product_no": 1034,
    "name": "로렌 기모 반팔 티셔츠",
-   "price": 18000,
-   "original_price": 19000,
+   "price": 19000,
+   "original_price": null,
    "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20261126/ee1fb93dc38c9498824b24f59fb69a1c.gif",
    "url": "https://stanst.kr/product/로렌-기모-반팔-티셔츠/1034/category/57/display/1/",
    "soldout": false,
@@ -27506,8 +27506,8 @@
    "shop_name": "스탠에스티",
    "product_no": 1033,
    "name": "바우어 기모 긴팔 티셔츠",
-   "price": 18000,
-   "original_price": 19000,
+   "price": 19000,
+   "original_price": null,
    "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20261126/5de27d7f50884dcbfc3223ecef89d690.gif",
    "url": "https://stanst.kr/product/바우어-기모-긴팔-티셔츠/1033/category/57/display/1/",
    "soldout": false,
@@ -27520,8 +27520,8 @@
    "shop_name": "스탠에스티",
    "product_no": 1032,
    "name": "니로 기모 조거 팬츠",
-   "price": 35000,
-   "original_price": 36800,
+   "price": 36800,
+   "original_price": null,
    "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20261126/7c01ed6158f5cb500b821396d3a790aa.gif",
    "url": "https://stanst.kr/product/니로-기모-조거-팬츠/1032/category/57/display/1/",
    "soldout": false,
@@ -27534,8 +27534,8 @@
    "shop_name": "스탠에스티",
    "product_no": 1031,
    "name": "이로 울 니트 케이블 후드집업",
-   "price": 72200,
-   "original_price": 76000,
+   "price": 76000,
+   "original_price": null,
    "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20261126/855663b80eaab349bab8f675d61a1150.gif",
    "url": "https://stanst.kr/product/이로-울-니트-케이블-후드집업/1031/category/57/display/1/",
    "soldout": false,
@@ -27554,7 +27554,7 @@
    "url": "https://stanst.kr/product/헬레니-융기모-st-맥시-스커트/1030/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-11-26",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -27568,7 +27568,7 @@
    "url": "https://stanst.kr/product/시엘-기모-코튼-와이드-팬츠/1029/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-11-26",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -27582,7 +27582,7 @@
    "url": "https://stanst.kr/product/카노-기모-딥-v-맨투맨/1028/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-11-26",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -27596,7 +27596,7 @@
    "url": "https://stanst.kr/product/제이콥-롱-야상-자켓/1027/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-11-26",
-   "is_new": true,
+   "is_new": false,
    "category": "아우터"
   },
   {
