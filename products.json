@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-04",
+ "collected": "2026-12-05",
  "products": [
   {
    "shop_id": "archiveryu",
@@ -4571,20 +4571,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4688,
-   "name": "해리 소프트-터치 리브드 티셔츠 (멜란지 차콜)",
-   "price": 19200,
-   "original_price": 20210,
-   "image": "https://thoughts.ai.kr/web/product/big/202610/62cf962f28f5a5cf4a5ffc72461f4b62.jpg",
-   "url": "https://thoughts.ai.kr/product/해리-소프트-터치-리브드-티셔츠-멜란지-차콜/4688/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-10-27",
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 4685,
    "name": "그로세토 멜란지 메리노울 루즈 핏 가디건 (화이트 멜란지)",
    "price": 57400,
@@ -4637,20 +4623,6 @@
    "first_seen": null,
    "is_new": false,
    "category": "아우터"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4675,
-   "name": "르네 딥 V넥 메리노울 니트 풀오버 (블랙)",
-   "price": 49200,
-   "original_price": 51780,
-   "image": "https://thoughts.ai.kr/web/product/big/202610/0bdd74a4e532f047cac0c617cee6c841.jpg",
-   "url": "https://thoughts.ai.kr/product/르네-딥-v넥-메리노울-니트-풀오버-블랙/4675/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -5043,20 +5015,6 @@
    "first_seen": null,
    "is_new": false,
    "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4581,
-   "name": "로웬 메리노울 세미 크롭 가디건 (그레이)",
-   "price": 42300,
-   "original_price": 44520,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/cafede779e01717ac0a6b9fcbe715c3e.jpg",
-   "url": "https://thoughts.ai.kr/product/로웬-메리노울-세미-크롭-가디건-그레이/4581/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -5677,20 +5635,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4118,
-   "name": "에올라 플레어 롱 맥시 원피스 (에센셜 블랙)",
-   "price": 54700,
-   "original_price": 57570,
-   "image": "https://thoughts.ai.kr/web/product/big/202609/db962eb8907b4a260189c21edd6daeca.jpg",
-   "url": "https://thoughts.ai.kr/product/에올라-플레어-롱-맥시-원피스-에센셜-블랙/4118/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "원피스"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 4076,
    "name": "브르노 A 미니 스커트 (차콜)",
    "price": 32300,
@@ -5977,20 +5921,6 @@
    "original_price": 57780,
    "image": "https://thoughts.ai.kr/web/product/big/202511/be45498e2889643f9e076b7ecf8df376.jpg",
    "url": "https://thoughts.ai.kr/product/루앙-2-way-파인울-가디건-다크-네이비-free/3871/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-21",
-   "is_new": false,
-   "category": "니트·가디건"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 3870,
-   "name": "루앙 2-way 파인울 가디건 (그레이), (free)",
-   "price": 54900,
-   "original_price": 57780,
-   "image": "https://thoughts.ai.kr/web/product/big/202511/fda62b86365700477628e9135d63e013.jpg",
-   "url": "https://thoughts.ai.kr/product/루앙-2-way-파인울-가디건-그레이-free/3870/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-21",
    "is_new": false,
@@ -6443,20 +6373,6 @@
    "first_seen": null,
    "is_new": false,
    "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 3721,
-   "name": "올랑 R 소프트 하찌 가디건 (브라운), (free)",
-   "price": 42300,
-   "original_price": 44520,
-   "image": "https://thoughts.ai.kr/web/product/big/202608/3c55d040897a6d11e2456a86e4639be1.jpg",
-   "url": "https://thoughts.ai.kr/product/올랑-r-소프트-하찌-가디건-브라운-free/3721/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -7553,6 +7469,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4688,
+   "name": "해리 소프트-터치 리브드 티셔츠 (멜란지 차콜)",
+   "price": 19200,
+   "original_price": 20210,
+   "image": "https://thoughts.ai.kr/web/product/big/202610/62cf962f28f5a5cf4a5ffc72461f4b62.jpg",
+   "url": "https://thoughts.ai.kr/product/해리-소프트-터치-리브드-티셔츠-멜란지-차콜/4688/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-10-27",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4676,
    "name": "랑스 SENT 캐시미어-핸드메이드 하프 코트 (딥 차콜)",
    "price": 247500,
@@ -7563,6 +7493,20 @@
    "first_seen": null,
    "is_new": false,
    "category": "아우터"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4675,
+   "name": "르네 딥 V넥 메리노울 니트 풀오버 (블랙)",
+   "price": 49200,
+   "original_price": 51780,
+   "image": "https://thoughts.ai.kr/web/product/big/202610/0bdd74a4e532f047cac0c617cee6c841.jpg",
+   "url": "https://thoughts.ai.kr/product/르네-딥-v넥-메리노울-니트-풀오버-블랙/4675/category/125/display/1/",
+   "soldout": true,
+   "first_seen": null,
+   "is_new": false,
+   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -7665,6 +7609,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4581,
+   "name": "로웬 메리노울 세미 크롭 가디건 (그레이)",
+   "price": 42300,
+   "original_price": 44520,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/cafede779e01717ac0a6b9fcbe715c3e.jpg",
+   "url": "https://thoughts.ai.kr/product/로웬-메리노울-세미-크롭-가디건-그레이/4581/category/125/display/1/",
+   "soldout": true,
+   "first_seen": null,
+   "is_new": false,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4548,
    "name": "아델린 텐셀 빅카라 블라우스 (포그 블루그레이)",
    "price": 43700,
@@ -7731,6 +7689,20 @@
    "first_seen": null,
    "is_new": false,
    "category": "하의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4118,
+   "name": "에올라 플레어 롱 맥시 원피스 (에센셜 블랙)",
+   "price": 54700,
+   "original_price": 57570,
+   "image": "https://thoughts.ai.kr/web/product/big/202609/db962eb8907b4a260189c21edd6daeca.jpg",
+   "url": "https://thoughts.ai.kr/product/에올라-플레어-롱-맥시-원피스-에센셜-블랙/4118/category/125/display/1/",
+   "soldout": true,
+   "first_seen": null,
+   "is_new": false,
+   "category": "원피스"
   },
   {
    "shop_id": "thoughts",
@@ -7829,6 +7801,20 @@
    "first_seen": "2026-11-21",
    "is_new": false,
    "category": "원피스"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 3870,
+   "name": "루앙 2-way 파인울 가디건 (그레이), (free)",
+   "price": 54900,
+   "original_price": 57780,
+   "image": "https://thoughts.ai.kr/web/product/big/202511/fda62b86365700477628e9135d63e013.jpg",
+   "url": "https://thoughts.ai.kr/product/루앙-2-way-파인울-가디건-그레이-free/3870/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-21",
+   "is_new": false,
+   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -8011,6 +7997,20 @@
    "first_seen": null,
    "is_new": false,
    "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 3721,
+   "name": "올랑 R 소프트 하찌 가디건 (브라운), (free)",
+   "price": 42300,
+   "original_price": 44520,
+   "image": "https://thoughts.ai.kr/web/product/big/202608/3c55d040897a6d11e2456a86e4639be1.jpg",
+   "url": "https://thoughts.ai.kr/product/올랑-r-소프트-하찌-가디건-브라운-free/3721/category/125/display/1/",
+   "soldout": true,
+   "first_seen": null,
+   "is_new": false,
+   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
