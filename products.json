@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-05",
+ "collected": "2026-12-06",
  "products": [
   {
    "shop_id": "archiveryu",
@@ -3935,21 +3935,7 @@
    "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-스카이블루/4765/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-12-03",
-   "is_new": true,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4764,
-   "name": "베로나 코듀로이 포켓 오버사이즈 셔츠 (다크 버건디)",
-   "price": 54700,
-   "original_price": 57570,
-   "image": "https://thoughts.ai.kr/web/product/big/202612/d38bc6c187b3f141c11964bc7d705382.jpg",
-   "url": "https://thoughts.ai.kr/product/베로나-코듀로이-포켓-오버사이즈-셔츠-다크-버건디/4764/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -4063,20 +4049,6 @@
    "first_seen": "2026-11-28",
    "is_new": false,
    "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4754,
-   "name": "엘레나 R 울 실크 타이 니트 (딥 차콜)",
-   "price": 59200,
-   "original_price": 62310,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/1e9320311f9760f37b09d459ab2f956f.jpg",
-   "url": "https://thoughts.ai.kr/product/엘레나-r-울-실크-타이-니트-딥-차콜/4754/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-27",
-   "is_new": false,
-   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -4371,20 +4343,6 @@
    "first_seen": "2026-11-10",
    "is_new": false,
    "category": "니트·가디건"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4723,
-   "name": "헤일런 레이스 새틴 레이어드 탑 (크림 아이보리)",
-   "price": 34000,
-   "original_price": 35780,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/af5e9e51760524d2c00f92bb86c8c54e.jpg",
-   "url": "https://thoughts.ai.kr/product/헤일런-레이스-새틴-레이어드-탑-크림-아이보리/4723/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-10",
-   "is_new": false,
-   "category": "상의"
   },
   {
    "shop_id": "thoughts",
@@ -7259,6 +7217,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4764,
+   "name": "베로나 코듀로이 포켓 오버사이즈 셔츠 (다크 버건디)",
+   "price": 54700,
+   "original_price": 57570,
+   "image": "https://thoughts.ai.kr/web/product/big/202612/d38bc6c187b3f141c11964bc7d705382.jpg",
+   "url": "https://thoughts.ai.kr/product/베로나-코듀로이-포켓-오버사이즈-셔츠-다크-버건디/4764/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-12-03",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4757,
    "name": "루에 V 날개사 루즈 핏 니트 (버건디)",
    "price": 49000,
@@ -7267,6 +7239,20 @@
    "url": "https://thoughts.ai.kr/product/루에-v-날개사-루즈-핏-니트-버건디/4757/category/125/display/1/",
    "soldout": true,
    "first_seen": "2026-11-28",
+   "is_new": false,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4754,
+   "name": "엘레나 R 울 실크 타이 니트 (딥 차콜)",
+   "price": 59200,
+   "original_price": 62310,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/1e9320311f9760f37b09d459ab2f956f.jpg",
+   "url": "https://thoughts.ai.kr/product/엘레나-r-울-실크-타이-니트-딥-차콜/4754/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-27",
    "is_new": false,
    "category": "니트·가디건"
   },
@@ -7395,6 +7381,20 @@
    "first_seen": "2026-11-11",
    "is_new": false,
    "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4723,
+   "name": "헤일런 레이스 새틴 레이어드 탑 (크림 아이보리)",
+   "price": 34000,
+   "original_price": 35780,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/af5e9e51760524d2c00f92bb86c8c54e.jpg",
+   "url": "https://thoughts.ai.kr/product/헤일런-레이스-새틴-레이어드-탑-크림-아이보리/4723/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-10",
+   "is_new": false,
+   "category": "상의"
   },
   {
    "shop_id": "thoughts",
@@ -18201,7 +18201,7 @@
    "url": "https://jud.co.kr/product/추천-로우드-퍼-하프코트/3071/category/24/display/1/",
    "soldout": false,
    "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "category": "아우터"
   },
   {
@@ -19181,7 +19181,7 @@
    "url": "https://jud.co.kr/product/프리지-헤어리-니트-3color/3070/category/25/display/1/",
    "soldout": false,
    "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "category": "니트·가디건"
   },
   {
@@ -21715,7 +21715,7 @@
    "url": "https://jud.co.kr/product/래빗-벨벳-레이스-스커트-2color/3069/category/26/display/1/",
    "soldout": false,
    "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -23769,7 +23769,7 @@
    "name": "(사장님추천!) 포그 집업 니트 셋업 [3color]",
    "price": 47000,
    "original_price": null,
-   "image": "https://jud.co.kr/web/product/medium/202612/027d66dc2219634386ce2c4e8fbf1978.png",
+   "image": "https://jud.co.kr/web/product/medium/202612/e76910b0133e598a1f97dd75af121b07.png",
    "url": "https://jud.co.kr/product/사장님추천-포그-집업-니트-셋업-3color/3075/category/27/display/1/",
    "soldout": false,
    "first_seen": "2026-12-04",
@@ -25181,8 +25181,8 @@
    "shop_name": "스탠에스티",
    "product_no": 1039,
    "name": "몬트 후리스 조거 팬츠",
-   "price": 37800,
-   "original_price": 39800,
+   "price": 39800,
+   "original_price": null,
    "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20261203/b01e361141cb09e6bc332d60a916ca9a.gif",
    "url": "https://stanst.kr/product/몬트-후리스-조거-팬츠/1039/category/57/display/1/",
    "soldout": false,
@@ -25195,8 +25195,8 @@
    "shop_name": "스탠에스티",
    "product_no": 1038,
    "name": "마리나 덤블 점퍼",
-   "price": 64600,
-   "original_price": 68000,
+   "price": 68000,
+   "original_price": null,
    "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20261203/de9f4274b44cd16c128697514ed01ab2.gif",
    "url": "https://stanst.kr/product/마리나-덤블-점퍼/1038/category/57/display/1/",
    "soldout": false,
@@ -25215,7 +25215,7 @@
    "url": "https://stanst.kr/product/로니-코듀로이-와이드-팬츠/1037/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -29079,7 +29079,7 @@
    "url": "https://stanst.kr/product/러드-파라슈트-와이드-팬츠/684/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-12-03",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
