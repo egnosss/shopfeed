@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-13",
+ "collected": "2026-12-14",
  "products": [
   {
    "shop_id": "archiveryu",
@@ -11,7 +11,7 @@
    "url": "https://archiveryu.com/product/detail.html?product_no=1461",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "아우터"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://archiveryu.com/product/detail.html?product_no=1460",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -37,7 +37,7 @@
    "url": "https://archiveryu.com/product/detail.html?product_no=1459",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "니트·가디건"
   },
   {
@@ -3995,6 +3995,62 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4796,
+   "name": "레토 R 울 멜란지 루즈 핏 니트 (크림 베이지)",
+   "price": 47200,
+   "original_price": 49680,
+   "image": "https://thoughts.ai.kr/web/product/big/202612/8cd9e0c4d179d9de7fe59dca16c44258.jpg",
+   "url": "https://thoughts.ai.kr/product/레토-r-울-멜란지-루즈-핏-니트-크림-베이지/4796/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4795,
+   "name": "몬드 기모-본딩 스트레이트 코듀로이 팬츠 (크림 베이지)",
+   "price": 49700,
+   "original_price": 52310,
+   "image": "https://thoughts.ai.kr/web/product/big/202612/68e79efb87c8b735ae56ad905476976c.jpg",
+   "url": "https://thoughts.ai.kr/product/몬드-기모-본딩-스트레이트-코듀로이-팬츠-크림-베이지/4795/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "category": "하의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4794,
+   "name": "몬드 기모-본딩 스트레이트 코듀로이 팬츠 (카키 브라운)",
+   "price": 49700,
+   "original_price": 52310,
+   "image": "https://thoughts.ai.kr/web/product/big/202612/6773d1c169efd998c8fa06b758c73b21.jpg",
+   "url": "https://thoughts.ai.kr/product/몬드-기모-본딩-스트레이트-코듀로이-팬츠-카키-브라운/4794/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "category": "하의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4793,
+   "name": "하임 R 보카시 울 니트 풀오버 (다크 블루)",
+   "price": 57900,
+   "original_price": 60940,
+   "image": "https://thoughts.ai.kr/web/product/big/202612/a4827eb936ebb2515006e387d5b3711d.jpg",
+   "url": "https://thoughts.ai.kr/product/하임-r-보카시-울-니트-풀오버-다크-블루/4793/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4792,
    "name": "그레이스 겨울 릴렉스드-스트레이트 트라우저 (블랙)",
    "price": 49200,
@@ -4003,7 +4059,7 @@
    "url": "https://thoughts.ai.kr/product/그레이스-겨울-릴렉스드-스트레이트-트라우저-블랙/4792/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -4017,7 +4073,7 @@
    "url": "https://thoughts.ai.kr/product/에이미-래글런-타이-블라우스-에토프/4791/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -4031,7 +4087,7 @@
    "url": "https://thoughts.ai.kr/product/로렌-r-핀턱-블라우스-베이지/4790/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -4045,7 +4101,7 @@
    "url": "https://thoughts.ai.kr/product/로렌-r-핀턱-블라우스-블랙/4789/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -4317,12 +4373,12 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4768,
-   "name": "러셀 기모 코듀로이 슬림 핏 셔츠 (딥 네이비)",
+   "product_no": 4767,
+   "name": "러셀 기모 코듀로이 슬림 핏 셔츠 (브라운)",
    "price": 49800,
    "original_price": 52420,
-   "image": "https://thoughts.ai.kr/web/product/big/202612/59170268df582534caca713ab3ec7ad2.jpg",
-   "url": "https://thoughts.ai.kr/product/러셀-기모-코듀로이-슬림-핏-셔츠-딥-네이비/4768/category/125/display/1/",
+   "image": "https://thoughts.ai.kr/web/product/big/202612/1c44472a0f8b72c7e8674f9ddefbaa0f.jpg",
+   "url": "https://thoughts.ai.kr/product/러셀-기모-코듀로이-슬림-핏-셔츠-브라운/4767/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-12-04",
    "is_new": false,
@@ -4331,14 +4387,14 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4765,
-   "name": "엘모 겨울 모달 폴라 티셔츠 (스카이블루)",
-   "price": 21700,
-   "original_price": 22840,
-   "image": "https://thoughts.ai.kr/web/product/big/202612/7db0efc2bb667b306c71fcfefcfe3163.jpg",
-   "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-스카이블루/4765/category/125/display/1/",
+   "product_no": 4766,
+   "name": "마레 피치 기모 포켓 셔츠 (골드 브라운)",
+   "price": 59000,
+   "original_price": 62100,
+   "image": "https://thoughts.ai.kr/web/product/big/202612/7b02ede38dbec5a7ed3266bb3400ece9.jpg",
+   "url": "https://thoughts.ai.kr/product/마레-피치-기모-포켓-셔츠-골드-브라운/4766/category/125/display/1/",
    "soldout": false,
-   "first_seen": "2026-12-03",
+   "first_seen": "2026-12-04",
    "is_new": false,
    "category": "상의"
   },
@@ -4353,6 +4409,20 @@
    "url": "https://thoughts.ai.kr/product/베로나-코듀로이-포켓-오버사이즈-셔츠-다크-버건디/4764/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-12-03",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4762,
+   "name": "헤밍웨이 ESSAY 겨울 기모 부클 스웻셔츠 (딥 그린)",
+   "price": 52300,
+   "original_price": 55050,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/90416c49862413f4a851a67487407d9c.jpg",
+   "url": "https://thoughts.ai.kr/product/헤밍웨이-essay-겨울-기모-부클-스웻셔츠-딥-그린/4762/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-01",
    "is_new": false,
    "category": "상의"
   },
@@ -4541,20 +4611,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4744,
-   "name": "엘모 겨울 모달 폴라 티셔츠 (아이보리)",
-   "price": 21700,
-   "original_price": 22840,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/dd3386c4bd7fb507a615a0d63595e539.jpg",
-   "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-아이보리/4744/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-19",
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 4743,
    "name": "매들린 비건 스웨이드 빅카라 블라우스 (네이비)",
    "price": 63400,
@@ -4569,12 +4625,40 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4741,
+   "name": "매들린 비건 스웨이드 빅카라 블라우스 (카멜)",
+   "price": 63400,
+   "original_price": 66730,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/71e01b35a5f47ae6af28a6cedac19124.jpg",
+   "url": "https://thoughts.ai.kr/product/매들린-비건-스웨이드-빅카라-블라우스-카멜/4741/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-11-18",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4740,
    "name": "몬테레이 V 울 멜란지 가디건 (멜란지 차콜)",
    "price": 54500,
    "original_price": 57360,
    "image": "https://thoughts.ai.kr/web/product/big/202611/a8b38b8224ab29f7cb04143a91cc4382.jpg",
    "url": "https://thoughts.ai.kr/product/몬테레이-v-울-멜란지-가디건-멜란지-차콜/4740/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-11-17",
+   "is_new": false,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4739,
+   "name": "몬테레이 V 울 멜란지 가디건 (블루 그레이)",
+   "price": 54500,
+   "original_price": 57360,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/8f01de482129aafeded45cb1a4f4ef57.jpg",
+   "url": "https://thoughts.ai.kr/product/몬테레이-v-울-멜란지-가디건-블루-그레이/4739/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-17",
    "is_new": false,
@@ -4635,6 +4719,20 @@
    "first_seen": "2026-11-14",
    "is_new": false,
    "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4732,
+   "name": "도호 R 파인울 와플 니트 풀오버 (아이보리)",
+   "price": 59200,
+   "original_price": 62310,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/e36b9736f6d4898c5880aae395a39eb3.jpg",
+   "url": "https://thoughts.ai.kr/product/도호-r-파인울-와플-니트-풀오버-아이보리/4732/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-11-13",
+   "is_new": false,
+   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -4723,6 +4821,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4722,
+   "name": "테레사 MELLOW 속기모 모달 폴라 티셔츠 (브라운)",
+   "price": 25500,
+   "original_price": 26840,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/afd382f7a40f5e2800b9f3627fea34e2.jpg",
+   "url": "https://thoughts.ai.kr/product/테레사-mellow-속기모-모달-폴라-티셔츠-브라운/4722/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-11-10",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4721,
    "name": "라벤나 퍼그 트위드 자켓 가디건 (차콜 그레이)",
    "price": 92500,
@@ -4737,26 +4849,12 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4720,
-   "name": "라벤나 퍼그 트위드 자켓 가디건 (미드나잇 블루)",
-   "price": 92500,
-   "original_price": 97360,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/2770aba6afc993f19edcd6a1cbe9ec30.jpg",
-   "url": "https://thoughts.ai.kr/product/라벤나-퍼그-트위드-자켓-가디건-미드나잇-블루/4720/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-07",
-   "is_new": false,
-   "category": "아우터"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4719,
-   "name": "오르 MELLOW 속기모 모달 반팔 폴라 티셔츠 (멜란지 그레이)",
-   "price": 23500,
-   "original_price": 24730,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/0a9fdcbc1419b5d14c9463358b03ac11.jpg",
-   "url": "https://thoughts.ai.kr/product/오르-mellow-속기모-모달-반팔-폴라-티셔츠-멜란지-그레이/4719/category/125/display/1/",
+   "product_no": 4718,
+   "name": "아일라 텐셀 드레이프 폴라 티셔츠 (차콜)",
+   "price": 25400,
+   "original_price": 26730,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/3c8aa13f8cdcbf0c558819ea3c32e21b.jpg",
+   "url": "https://thoughts.ai.kr/product/아일라-텐셀-드레이프-폴라-티셔츠-차콜/4718/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-07",
    "is_new": false,
@@ -4817,6 +4915,20 @@
    "first_seen": "2026-11-04",
    "is_new": false,
    "category": "아우터"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4703,
+   "name": "레이첼 겨울 기모 코듀로이 플레어 팬츠 (클래식 네이비)",
+   "price": 49200,
+   "original_price": 51780,
+   "image": "https://thoughts.ai.kr/web/product/big/202610/fd85bf14d26f225289c7b53d0cbe8032.jpg",
+   "url": "https://thoughts.ai.kr/product/레이첼-겨울-기모-코듀로이-플레어-팬츠-클래식-네이비/4703/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-11-03",
+   "is_new": false,
+   "category": "하의"
   },
   {
    "shop_id": "thoughts",
@@ -4925,6 +5037,20 @@
    "original_price": 62520,
    "image": "https://thoughts.ai.kr/web/product/big/202610/a9693ca6c860e1f2afa1741875a62e43.jpg",
    "url": "https://thoughts.ai.kr/product/해리스-야크-모크넥-니트-풀오버-엔틱-블루/4680/category/125/display/1/",
+   "soldout": false,
+   "first_seen": null,
+   "is_new": false,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4675,
+   "name": "르네 딥 V넥 메리노울 니트 풀오버 (블랙)",
+   "price": 49200,
+   "original_price": 51780,
+   "image": "https://thoughts.ai.kr/web/product/big/202610/0bdd74a4e532f047cac0c617cee6c841.jpg",
+   "url": "https://thoughts.ai.kr/product/르네-딥-v넥-메리노울-니트-풀오버-블랙/4675/category/125/display/1/",
    "soldout": false,
    "first_seen": null,
    "is_new": false,
@@ -5325,6 +5451,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4580,
+   "name": "마일스 세미 크롭 다트-포인트 셔츠 (스카이블루)",
+   "price": 42300,
+   "original_price": 44520,
+   "image": "https://thoughts.ai.kr/web/product/big/202609/0432b16bb2cb08dbd56686831f5ce053.jpg",
+   "url": "https://thoughts.ai.kr/product/마일스-세미-크롭-다트-포인트-셔츠-스카이블루/4580/category/125/display/1/",
+   "soldout": false,
+   "first_seen": null,
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4579,
    "name": "에블린 플리츠 롱 스커트 (딥 네이비)",
    "price": 49200,
@@ -5433,6 +5573,20 @@
    "first_seen": null,
    "is_new": false,
    "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4565,
+   "name": "도브 에어리-터치 골지 슬림 가디건 (다크 브라운)",
+   "price": 49700,
+   "original_price": 52310,
+   "image": "https://thoughts.ai.kr/web/product/big/202609/76e546b5ca86f7cd8f42c56c15173234.jpg",
+   "url": "https://thoughts.ai.kr/product/도브-에어리-터치-골지-슬림-가디건-다크-브라운/4565/category/125/display/1/",
+   "soldout": false,
+   "first_seen": null,
+   "is_new": false,
+   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -5615,6 +5769,20 @@
    "first_seen": null,
    "is_new": false,
    "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4509,
+   "name": "데론 코듀로이 A 하프 팬츠 (블랙)",
+   "price": 39700,
+   "original_price": 41780,
+   "image": "https://thoughts.ai.kr/web/product/big/202610/8d2bf5dffdf7d3599624e18cb4c01819.jpg",
+   "url": "https://thoughts.ai.kr/product/데론-코듀로이-a-하프-팬츠-블랙/4509/category/125/display/1/",
+   "soldout": false,
+   "first_seen": null,
+   "is_new": false,
+   "category": "하의"
   },
   {
    "shop_id": "thoughts",
@@ -5885,20 +6053,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4057,
-   "name": "에머리 스트라이프 셔츠 블라우스 (네이비)",
-   "price": 49700,
-   "original_price": 52310,
-   "image": "https://thoughts.ai.kr/web/product/big/202608/0ca31d8ea5ac631203bd5a89b48027d6.jpg",
-   "url": "https://thoughts.ai.kr/product/에머리-스트라이프-셔츠-블라우스-네이비/4057/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 4055,
    "name": "우드 스탠다드 20수 보트넥 티셔츠 (아이보리)",
    "price": 19800,
@@ -5937,6 +6091,20 @@
    "first_seen": null,
    "is_new": false,
    "category": "원피스"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 4039,
+   "name": "이블린 모달 빅카라 블라우스 (더스티 블루), (free)",
+   "price": 49400,
+   "original_price": 52000,
+   "image": "https://thoughts.ai.kr/web/product/big/202608/7c2ac1b8785db08dc2a8b3b4df6e7cbe.jpg",
+   "url": "https://thoughts.ai.kr/product/이블린-모달-빅카라-블라우스-더스티-블루-free/4039/category/125/display/1/",
+   "soldout": false,
+   "first_seen": null,
+   "is_new": false,
+   "category": "상의"
   },
   {
    "shop_id": "thoughts",
@@ -6081,20 +6249,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 3918,
-   "name": "호른 헨리넥 니트 풀오버 (차콜), (free)",
-   "price": 49700,
-   "original_price": 52310,
-   "image": "https://thoughts.ai.kr/web/product/big/202511/2dfab340a13391b93ddf9e585d2c68ad.jpg",
-   "url": "https://thoughts.ai.kr/product/호른-헨리넥-니트-풀오버-차콜-free/3918/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-13",
-   "is_new": false,
-   "category": "니트·가디건"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 3906,
    "name": "모데나 겨울 릴렉스드-와이드 트라우저 (딥 차콜)",
    "price": 49500,
@@ -6117,6 +6271,20 @@
    "url": "https://thoughts.ai.kr/product/테베-기모-플리츠-미니-스커트-브라운/3885/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-10",
+   "is_new": false,
+   "category": "하의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 3884,
+   "name": "테베 기모 플리츠 미니 스커트 (블랙)",
+   "price": 39700,
+   "original_price": 41780,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/263bfa42b6c23b3fc4b51b1c0050d19a.jpg",
+   "url": "https://thoughts.ai.kr/product/테베-기모-플리츠-미니-스커트-블랙/3884/category/125/display/1/",
+   "soldout": false,
+   "first_seen": "2026-11-07",
    "is_new": false,
    "category": "하의"
   },
@@ -6185,20 +6353,6 @@
    "original_price": 36520,
    "image": "https://thoughts.ai.kr/web/product/big/202511/94e394194411edb6b604348dfd884669.jpg",
    "url": "https://thoughts.ai.kr/product/디모인-컴포트-터틀넥-니트-멜란지-그레이-free/3858/category/125/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-03",
-   "is_new": false,
-   "category": "니트·가디건"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 3857,
-   "name": "디모인 컴포트 터틀넥 니트 (딥 차콜), (free)",
-   "price": 34700,
-   "original_price": 36520,
-   "image": "https://thoughts.ai.kr/web/product/big/202510/db157ca69aa4fcf377165edc2a9053b5.jpg",
-   "url": "https://thoughts.ai.kr/product/디모인-컴포트-터틀넥-니트-딥-차콜-free/3857/category/125/display/1/",
    "soldout": false,
    "first_seen": "2026-11-03",
    "is_new": false,
@@ -6291,12 +6445,12 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 3819,
-   "name": "알베흐 하프넥 타이 블라우스 (아이보리), (free)",
+   "product_no": 3818,
+   "name": "알베흐 하프넥 타이 블라우스 (블랙), (free)",
    "price": 49200,
    "original_price": 51780,
-   "image": "https://thoughts.ai.kr/web/product/big/202608/2e2395bfdc87de82597d9f45def4781d.jpg",
-   "url": "https://thoughts.ai.kr/product/알베흐-하프넥-타이-블라우스-아이보리-free/3819/category/125/display/1/",
+   "image": "https://thoughts.ai.kr/web/product/big/202608/32130cc964fdd3f2e75f008f752aee43.jpg",
+   "url": "https://thoughts.ai.kr/product/알베흐-하프넥-타이-블라우스-블랙-free/3818/category/125/display/1/",
    "soldout": false,
    "first_seen": null,
    "is_new": false,
@@ -6893,6 +7047,34 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 3616,
+   "name": "오스틴 핀턱 숏 슬랙스 (블랙)",
+   "price": 29700,
+   "original_price": 31260,
+   "image": "https://thoughts.ai.kr/web/product/big/202509/5d72ecfcc834813aa4336b6f71ef4674.jpg",
+   "url": "https://thoughts.ai.kr/product/오스틴-핀턱-숏-슬랙스-블랙/3616/category/125/display/1/",
+   "soldout": false,
+   "first_seen": null,
+   "is_new": false,
+   "category": "하의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 3615,
+   "name": "라모나 스트랩 맥시 스커트 (블랙)",
+   "price": 44900,
+   "original_price": 47260,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/977e9c83a63490c3dc75d65df8558182.jpg",
+   "url": "https://thoughts.ai.kr/product/라모나-스트랩-맥시-스커트-블랙/3615/category/125/display/1/",
+   "soldout": false,
+   "first_seen": null,
+   "is_new": false,
+   "category": "하의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 3613,
    "name": "그라드 시스루 슬리브리스 탑 (아이보리), (free)",
    "price": 16700,
@@ -6991,20 +7173,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 3587,
-   "name": "브리드 U 립 티셔츠 (아이보리), (free)",
-   "price": 22500,
-   "original_price": 23680,
-   "image": "https://thoughts.ai.kr/web/product/big/202509/01c5aa2eb0b27bb2bd9db9323e70160c.jpg",
-   "url": "https://thoughts.ai.kr/product/브리드-u-립-티셔츠-아이보리-free/3587/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 3577,
    "name": "주니 실버 소가죽벨트",
    "price": 24800,
@@ -7043,20 +7211,6 @@
    "first_seen": null,
    "is_new": false,
    "category": "잡화"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 3573,
-   "name": "리안 링클프리 셔츠 블라우스 (블랙), (free)",
-   "price": 42300,
-   "original_price": 44520,
-   "image": "https://thoughts.ai.kr/web/product/big/202608/ea6bd5adb0d53715af81f0102aad7234.jpg",
-   "url": "https://thoughts.ai.kr/product/리안-링클프리-셔츠-블라우스-블랙-free/3573/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "상의"
   },
   {
    "shop_id": "thoughts",
@@ -7327,20 +7481,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 3518,
-   "name": "솔렌 2-way 타이 블라우스 (블랙), (free)",
-   "price": 45700,
-   "original_price": 48100,
-   "image": "https://thoughts.ai.kr/web/product/big/202509/9806feaaee05f2aa0765782ec35303a5.jpg",
-   "url": "https://thoughts.ai.kr/product/솔렌-2-way-타이-블라우스-블랙-free/3518/category/125/display/1/",
-   "soldout": false,
-   "first_seen": null,
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 3515,
    "name": "아를 V 캐시미어 홀가먼트 니트 (에토프), (free)",
    "price": 62500,
@@ -7383,12 +7523,12 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4767,
-   "name": "러셀 기모 코듀로이 슬림 핏 셔츠 (브라운)",
+   "product_no": 4768,
+   "name": "러셀 기모 코듀로이 슬림 핏 셔츠 (딥 네이비)",
    "price": 49800,
    "original_price": 52420,
-   "image": "https://thoughts.ai.kr/web/product/big/202612/1c44472a0f8b72c7e8674f9ddefbaa0f.jpg",
-   "url": "https://thoughts.ai.kr/product/러셀-기모-코듀로이-슬림-핏-셔츠-브라운/4767/category/125/display/1/",
+   "image": "https://thoughts.ai.kr/web/product/big/202612/59170268df582534caca713ab3ec7ad2.jpg",
+   "url": "https://thoughts.ai.kr/product/러셀-기모-코듀로이-슬림-핏-셔츠-딥-네이비/4768/category/125/display/1/",
    "soldout": true,
    "first_seen": "2026-12-04",
    "is_new": false,
@@ -7397,14 +7537,14 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4766,
-   "name": "마레 피치 기모 포켓 셔츠 (골드 브라운)",
-   "price": 59000,
-   "original_price": 62100,
-   "image": "https://thoughts.ai.kr/web/product/big/202612/7b02ede38dbec5a7ed3266bb3400ece9.jpg",
-   "url": "https://thoughts.ai.kr/product/마레-피치-기모-포켓-셔츠-골드-브라운/4766/category/125/display/1/",
+   "product_no": 4765,
+   "name": "엘모 겨울 모달 폴라 티셔츠 (스카이블루)",
+   "price": 21700,
+   "original_price": 22840,
+   "image": "https://thoughts.ai.kr/web/product/big/202612/7db0efc2bb667b306c71fcfefcfe3163.jpg",
+   "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-스카이블루/4765/category/125/display/1/",
    "soldout": true,
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-03",
    "is_new": false,
    "category": "상의"
   },
@@ -7417,20 +7557,6 @@
    "original_price": 66730,
    "image": "https://thoughts.ai.kr/web/product/big/202611/715e4e47bfeeaa6c36289cae443f53db.jpg",
    "url": "https://thoughts.ai.kr/product/매들린-비건-스웨이드-빅카라-블라우스-블랙/4763/category/125/display/1/",
-   "soldout": true,
-   "first_seen": "2026-12-01",
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4762,
-   "name": "헤밍웨이 ESSAY 겨울 기모 부클 스웻셔츠 (딥 그린)",
-   "price": 52300,
-   "original_price": 55050,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/90416c49862413f4a851a67487407d9c.jpg",
-   "url": "https://thoughts.ai.kr/product/헤밍웨이-essay-겨울-기모-부클-스웻셔츠-딥-그린/4762/category/125/display/1/",
    "soldout": true,
    "first_seen": "2026-12-01",
    "is_new": false,
@@ -7495,6 +7621,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 4744,
+   "name": "엘모 겨울 모달 폴라 티셔츠 (아이보리)",
+   "price": 21700,
+   "original_price": 22840,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/dd3386c4bd7fb507a615a0d63595e539.jpg",
+   "url": "https://thoughts.ai.kr/product/엘모-겨울-모달-폴라-티셔츠-아이보리/4744/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-19",
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 4742,
    "name": "엘레나 R 울 실크 타이 니트 (멜란지 그레이)",
    "price": 59200,
@@ -7503,34 +7643,6 @@
    "url": "https://thoughts.ai.kr/product/엘레나-r-울-실크-타이-니트-멜란지-그레이/4742/category/125/display/1/",
    "soldout": true,
    "first_seen": "2026-11-18",
-   "is_new": false,
-   "category": "니트·가디건"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4741,
-   "name": "매들린 비건 스웨이드 빅카라 블라우스 (카멜)",
-   "price": 63400,
-   "original_price": 66730,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/71e01b35a5f47ae6af28a6cedac19124.jpg",
-   "url": "https://thoughts.ai.kr/product/매들린-비건-스웨이드-빅카라-블라우스-카멜/4741/category/125/display/1/",
-   "soldout": true,
-   "first_seen": "2026-11-18",
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4739,
-   "name": "몬테레이 V 울 멜란지 가디건 (블루 그레이)",
-   "price": 54500,
-   "original_price": 57360,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/8f01de482129aafeded45cb1a4f4ef57.jpg",
-   "url": "https://thoughts.ai.kr/product/몬테레이-v-울-멜란지-가디건-블루-그레이/4739/category/125/display/1/",
-   "soldout": true,
-   "first_seen": "2026-11-17",
    "is_new": false,
    "category": "니트·가디건"
   },
@@ -7561,20 +7673,6 @@
    "first_seen": "2026-11-14",
    "is_new": false,
    "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4732,
-   "name": "도호 R 파인울 와플 니트 풀오버 (아이보리)",
-   "price": 59200,
-   "original_price": 62310,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/e36b9736f6d4898c5880aae395a39eb3.jpg",
-   "url": "https://thoughts.ai.kr/product/도호-r-파인울-와플-니트-풀오버-아이보리/4732/category/125/display/1/",
-   "soldout": true,
-   "first_seen": "2026-11-13",
-   "is_new": false,
-   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -7621,26 +7719,26 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4722,
-   "name": "테레사 MELLOW 속기모 모달 폴라 티셔츠 (브라운)",
-   "price": 25500,
-   "original_price": 26840,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/afd382f7a40f5e2800b9f3627fea34e2.jpg",
-   "url": "https://thoughts.ai.kr/product/테레사-mellow-속기모-모달-폴라-티셔츠-브라운/4722/category/125/display/1/",
+   "product_no": 4720,
+   "name": "라벤나 퍼그 트위드 자켓 가디건 (미드나잇 블루)",
+   "price": 92500,
+   "original_price": 97360,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/2770aba6afc993f19edcd6a1cbe9ec30.jpg",
+   "url": "https://thoughts.ai.kr/product/라벤나-퍼그-트위드-자켓-가디건-미드나잇-블루/4720/category/125/display/1/",
    "soldout": true,
-   "first_seen": "2026-11-10",
+   "first_seen": "2026-11-07",
    "is_new": false,
-   "category": "상의"
+   "category": "아우터"
   },
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4718,
-   "name": "아일라 텐셀 드레이프 폴라 티셔츠 (차콜)",
-   "price": 25400,
-   "original_price": 26730,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/3c8aa13f8cdcbf0c558819ea3c32e21b.jpg",
-   "url": "https://thoughts.ai.kr/product/아일라-텐셀-드레이프-폴라-티셔츠-차콜/4718/category/125/display/1/",
+   "product_no": 4719,
+   "name": "오르 MELLOW 속기모 모달 반팔 폴라 티셔츠 (멜란지 그레이)",
+   "price": 23500,
+   "original_price": 24730,
+   "image": "https://thoughts.ai.kr/web/product/big/202611/0a9fdcbc1419b5d14c9463358b03ac11.jpg",
+   "url": "https://thoughts.ai.kr/product/오르-mellow-속기모-모달-반팔-폴라-티셔츠-멜란지-그레이/4719/category/125/display/1/",
    "soldout": true,
    "first_seen": "2026-11-07",
    "is_new": false,
@@ -7673,20 +7771,6 @@
    "first_seen": "2026-11-04",
    "is_new": false,
    "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4703,
-   "name": "레이첼 겨울 기모 코듀로이 플레어 팬츠 (클래식 네이비)",
-   "price": 49200,
-   "original_price": 51780,
-   "image": "https://thoughts.ai.kr/web/product/big/202610/fd85bf14d26f225289c7b53d0cbe8032.jpg",
-   "url": "https://thoughts.ai.kr/product/레이첼-겨울-기모-코듀로이-플레어-팬츠-클래식-네이비/4703/category/125/display/1/",
-   "soldout": true,
-   "first_seen": "2026-11-03",
-   "is_new": false,
-   "category": "하의"
   },
   {
    "shop_id": "thoughts",
@@ -7743,20 +7827,6 @@
    "first_seen": null,
    "is_new": false,
    "category": "아우터"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4675,
-   "name": "르네 딥 V넥 메리노울 니트 풀오버 (블랙)",
-   "price": 49200,
-   "original_price": 51780,
-   "image": "https://thoughts.ai.kr/web/product/big/202610/0bdd74a4e532f047cac0c617cee6c841.jpg",
-   "url": "https://thoughts.ai.kr/product/르네-딥-v넥-메리노울-니트-풀오버-블랙/4675/category/125/display/1/",
-   "soldout": true,
-   "first_seen": null,
-   "is_new": false,
-   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -7873,20 +7943,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4580,
-   "name": "마일스 세미 크롭 다트-포인트 셔츠 (스카이블루)",
-   "price": 42300,
-   "original_price": 44520,
-   "image": "https://thoughts.ai.kr/web/product/big/202609/0432b16bb2cb08dbd56686831f5ce053.jpg",
-   "url": "https://thoughts.ai.kr/product/마일스-세미-크롭-다트-포인트-셔츠-스카이블루/4580/category/125/display/1/",
-   "soldout": true,
-   "first_seen": null,
-   "is_new": false,
-   "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 4568,
    "name": "마일스 세미 크롭 다트-포인트 셔츠 (프로빈스 블루)",
    "price": 42300,
@@ -7901,20 +7957,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4565,
-   "name": "도브 에어리-터치 골지 슬림 가디건 (다크 브라운)",
-   "price": 49700,
-   "original_price": 52310,
-   "image": "https://thoughts.ai.kr/web/product/big/202609/76e546b5ca86f7cd8f42c56c15173234.jpg",
-   "url": "https://thoughts.ai.kr/product/도브-에어리-터치-골지-슬림-가디건-다크-브라운/4565/category/125/display/1/",
-   "soldout": true,
-   "first_seen": null,
-   "is_new": false,
-   "category": "니트·가디건"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 4548,
    "name": "아델린 텐셀 빅카라 블라우스 (포그 블루그레이)",
    "price": 43700,
@@ -7925,20 +7967,6 @@
    "first_seen": null,
    "is_new": false,
    "category": "상의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 4509,
-   "name": "데론 코듀로이 A 하프 팬츠 (블랙)",
-   "price": 39700,
-   "original_price": 41780,
-   "image": "https://thoughts.ai.kr/web/product/big/202610/8d2bf5dffdf7d3599624e18cb4c01819.jpg",
-   "url": "https://thoughts.ai.kr/product/데론-코듀로이-a-하프-팬츠-블랙/4509/category/125/display/1/",
-   "soldout": true,
-   "first_seen": null,
-   "is_new": false,
-   "category": "하의"
   },
   {
    "shop_id": "thoughts",
@@ -8055,12 +8083,12 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 4039,
-   "name": "이블린 모달 빅카라 블라우스 (더스티 블루), (free)",
-   "price": 49400,
-   "original_price": 52000,
-   "image": "https://thoughts.ai.kr/web/product/big/202608/7c2ac1b8785db08dc2a8b3b4df6e7cbe.jpg",
-   "url": "https://thoughts.ai.kr/product/이블린-모달-빅카라-블라우스-더스티-블루-free/4039/category/125/display/1/",
+   "product_no": 4057,
+   "name": "에머리 스트라이프 셔츠 블라우스 (네이비)",
+   "price": 49700,
+   "original_price": 52310,
+   "image": "https://thoughts.ai.kr/web/product/big/202608/0ca31d8ea5ac631203bd5a89b48027d6.jpg",
+   "url": "https://thoughts.ai.kr/product/에머리-스트라이프-셔츠-블라우스-네이비/4057/category/125/display/1/",
    "soldout": true,
    "first_seen": null,
    "is_new": false,
@@ -8111,6 +8139,20 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 3918,
+   "name": "호른 헨리넥 니트 풀오버 (차콜), (free)",
+   "price": 49700,
+   "original_price": 52310,
+   "image": "https://thoughts.ai.kr/web/product/big/202511/2dfab340a13391b93ddf9e585d2c68ad.jpg",
+   "url": "https://thoughts.ai.kr/product/호른-헨리넥-니트-풀오버-차콜-free/3918/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-13",
+   "is_new": false,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 3912,
    "name": "호른 헨리넥 니트 풀오버 (멜란지 브라운), (free)",
    "price": 49700,
@@ -8135,20 +8177,6 @@
    "first_seen": "2026-11-21",
    "is_new": false,
    "category": "원피스"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 3884,
-   "name": "테베 기모 플리츠 미니 스커트 (블랙)",
-   "price": 39700,
-   "original_price": 41780,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/263bfa42b6c23b3fc4b51b1c0050d19a.jpg",
-   "url": "https://thoughts.ai.kr/product/테베-기모-플리츠-미니-스커트-블랙/3884/category/125/display/1/",
-   "soldout": true,
-   "first_seen": "2026-11-07",
-   "is_new": false,
-   "category": "하의"
   },
   {
    "shop_id": "thoughts",
@@ -8191,6 +8219,20 @@
    "first_seen": "2026-10-30",
    "is_new": false,
    "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 3857,
+   "name": "디모인 컴포트 터틀넥 니트 (딥 차콜), (free)",
+   "price": 34700,
+   "original_price": 36520,
+   "image": "https://thoughts.ai.kr/web/product/big/202510/db157ca69aa4fcf377165edc2a9053b5.jpg",
+   "url": "https://thoughts.ai.kr/product/디모인-컴포트-터틀넥-니트-딥-차콜-free/3857/category/125/display/1/",
+   "soldout": true,
+   "first_seen": "2026-11-03",
+   "is_new": false,
+   "category": "니트·가디건"
   },
   {
    "shop_id": "thoughts",
@@ -8279,12 +8321,12 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 3818,
-   "name": "알베흐 하프넥 타이 블라우스 (블랙), (free)",
+   "product_no": 3819,
+   "name": "알베흐 하프넥 타이 블라우스 (아이보리), (free)",
    "price": 49200,
    "original_price": 51780,
-   "image": "https://thoughts.ai.kr/web/product/big/202608/32130cc964fdd3f2e75f008f752aee43.jpg",
-   "url": "https://thoughts.ai.kr/product/알베흐-하프넥-타이-블라우스-블랙-free/3818/category/125/display/1/",
+   "image": "https://thoughts.ai.kr/web/product/big/202608/2e2395bfdc87de82597d9f45def4781d.jpg",
+   "url": "https://thoughts.ai.kr/product/알베흐-하프넥-타이-블라우스-아이보리-free/3819/category/125/display/1/",
    "soldout": true,
    "first_seen": null,
    "is_new": false,
@@ -8503,34 +8545,6 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
-   "product_no": 3616,
-   "name": "오스틴 핀턱 숏 슬랙스 (블랙)",
-   "price": 29700,
-   "original_price": 31260,
-   "image": "https://thoughts.ai.kr/web/product/big/202509/5d72ecfcc834813aa4336b6f71ef4674.jpg",
-   "url": "https://thoughts.ai.kr/product/오스틴-핀턱-숏-슬랙스-블랙/3616/category/125/display/1/",
-   "soldout": true,
-   "first_seen": null,
-   "is_new": false,
-   "category": "하의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
-   "product_no": 3615,
-   "name": "라모나 스트랩 맥시 스커트 (블랙)",
-   "price": 44900,
-   "original_price": 47260,
-   "image": "https://thoughts.ai.kr/web/product/big/202611/977e9c83a63490c3dc75d65df8558182.jpg",
-   "url": "https://thoughts.ai.kr/product/라모나-스트랩-맥시-스커트-블랙/3615/category/125/display/1/",
-   "soldout": true,
-   "first_seen": null,
-   "is_new": false,
-   "category": "하의"
-  },
-  {
-   "shop_id": "thoughts",
-   "shop_name": "사색",
    "product_no": 3604,
    "name": "안나 래글런 커프스 셔츠 (프로빈스 블루), (free)",
    "price": 37900,
@@ -8573,6 +8587,34 @@
   {
    "shop_id": "thoughts",
    "shop_name": "사색",
+   "product_no": 3587,
+   "name": "브리드 U 립 티셔츠 (아이보리), (free)",
+   "price": 22500,
+   "original_price": 23680,
+   "image": "https://thoughts.ai.kr/web/product/big/202509/01c5aa2eb0b27bb2bd9db9323e70160c.jpg",
+   "url": "https://thoughts.ai.kr/product/브리드-u-립-티셔츠-아이보리-free/3587/category/125/display/1/",
+   "soldout": true,
+   "first_seen": null,
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 3573,
+   "name": "리안 링클프리 셔츠 블라우스 (블랙), (free)",
+   "price": 42300,
+   "original_price": 44520,
+   "image": "https://thoughts.ai.kr/web/product/big/202608/ea6bd5adb0d53715af81f0102aad7234.jpg",
+   "url": "https://thoughts.ai.kr/product/리안-링클프리-셔츠-블라우스-블랙-free/3573/category/125/display/1/",
+   "soldout": true,
+   "first_seen": null,
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
    "product_no": 3560,
    "name": "이올라 릴렉스드 싱글 블레이저 (블랙), (free)",
    "price": 99700,
@@ -8607,6 +8649,20 @@
    "original_price": 44520,
    "image": "https://thoughts.ai.kr/web/product/big/202608/10adfce8e2ad3dc05ef5b2bfa15d9042.jpg",
    "url": "https://thoughts.ai.kr/product/엘르-슬림핏-스트라이프-셔츠-머드-베이지-free/3519/category/125/display/1/",
+   "soldout": true,
+   "first_seen": null,
+   "is_new": false,
+   "category": "상의"
+  },
+  {
+   "shop_id": "thoughts",
+   "shop_name": "사색",
+   "product_no": 3518,
+   "name": "솔렌 2-way 타이 블라우스 (블랙), (free)",
+   "price": 45700,
+   "original_price": 48100,
+   "image": "https://thoughts.ai.kr/web/product/big/202509/9806feaaee05f2aa0765782ec35303a5.jpg",
+   "url": "https://thoughts.ai.kr/product/솔렌-2-way-타이-블라우스-블랙-free/3518/category/125/display/1/",
    "soldout": true,
    "first_seen": null,
    "is_new": false,
@@ -10975,7 +11031,7 @@
    "url": "https://roysbrown.com/product/세서미-크리스마스-하프-티셔츠/19909/category/115/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -10989,7 +11045,7 @@
    "url": "https://roysbrown.com/product/맥컬리-크리스마스-하프-티셔츠/19908/category/115/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -11003,7 +11059,7 @@
    "url": "https://roysbrown.com/product/링거-스트라이프-기모-티셔츠/19907/category/115/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -16517,7 +16573,7 @@
    "original_price": 95900,
    "image": "https://roysbrown.com/web/product/medium/202510/1cdfb63d6bd24d55484669d0730c0e68.jpg",
    "url": "https://roysbrown.com/product/후디드-시어-웰론-경량-패딩/18883/category/115/display/1/",
-   "soldout": true,
+   "soldout": false,
    "first_seen": null,
    "is_new": false,
    "category": "아우터"
@@ -18835,6 +18891,20 @@
   {
    "shop_id": "jud",
    "shop_name": "주드",
+   "product_no": 3085,
+   "name": "헤이븐 덤블 점퍼 [2color]",
+   "price": 104000,
+   "original_price": null,
+   "image": "https://jud.co.kr/web/product/medium/202612/6fd2427e6e730d3112727c17eb84981c.jpeg",
+   "url": "https://jud.co.kr/product/헤이븐-덤블-점퍼-2color/3085/category/24/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "category": "아우터"
+  },
+  {
+   "shop_id": "jud",
+   "shop_name": "주드",
    "product_no": 3082,
    "name": "(울100) 클래시 핸드메이드 코트 [2color]",
    "price": 229000,
@@ -18843,7 +18913,7 @@
    "url": "https://jud.co.kr/product/울100-클래시-핸드메이드-코트-2color/3082/category/24/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "아우터"
   },
   {
@@ -18925,20 +18995,6 @@
    "original_price": null,
    "image": "https://jud.co.kr/web/product/medium/202602/09db1c2b5333f71918df2f6176f50adb.jpg",
    "url": "https://jud.co.kr/product/브랜드공정울70-오슬로하프ct-2color/3060/category/24/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-27",
-   "is_new": false,
-   "category": "아우터"
-  },
-  {
-   "shop_id": "jud",
-   "shop_name": "주드",
-   "product_no": 3059,
-   "name": "(울100/누빔안감) 스네브울jk [2color]",
-   "price": 176000,
-   "original_price": null,
-   "image": "https://jud.co.kr/web/product/medium/202512/fc5ca823716f1face60b2babe3645a06.jpg",
-   "url": "https://jud.co.kr/product/울100누빔안감-스네브울jk-2color/3059/category/24/display/1/",
    "soldout": false,
    "first_seen": "2026-11-27",
    "is_new": false,
@@ -19109,20 +19165,6 @@
    "url": "https://jud.co.kr/product/made-color-버킷알파카더블ct/3031/category/24/display/1/",
    "soldout": false,
    "first_seen": "2026-11-13",
-   "is_new": false,
-   "category": "아우터"
-  },
-  {
-   "shop_id": "jud",
-   "shop_name": "주드",
-   "product_no": 3028,
-   "name": "다이아 블룸 퍼 자켓 [2color]",
-   "price": 140000,
-   "original_price": null,
-   "image": "https://jud.co.kr/web/product/medium/202611/ebb6a1bdd75331d9657f03a3decc5da9.jpeg",
-   "url": "https://jud.co.kr/product/다이아-블룸-퍼-자켓-2color/3028/category/24/display/1/",
-   "soldout": false,
-   "first_seen": "2026-11-12",
    "is_new": false,
    "category": "아우터"
   },
@@ -19843,6 +19885,20 @@
   {
    "shop_id": "jud",
    "shop_name": "주드",
+   "product_no": 3084,
+   "name": "(양모/울100) 리즈 홀가먼트 니트 [2color]",
+   "price": 52000,
+   "original_price": null,
+   "image": "https://jud.co.kr/web/product/medium/202612/ba6106d05126ca991e499983296e1dd4.jpeg",
+   "url": "https://jud.co.kr/product/양모울100-리즈-홀가먼트-니트-2color/3084/category/25/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "category": "니트·가디건"
+  },
+  {
+   "shop_id": "jud",
+   "shop_name": "주드",
    "product_no": 3083,
    "name": "쿠우 양기모 후드 집업 [2color]",
    "price": 69000,
@@ -19851,7 +19907,7 @@
    "url": "https://jud.co.kr/product/쿠우-양기모-후드-집업-2color/3083/category/25/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "아우터"
   },
   {
@@ -19865,7 +19921,7 @@
    "url": "https://jud.co.kr/product/아몬즈-롤업-반팔-니트-2color/3081/category/25/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "니트·가디건"
   },
   {
@@ -19879,7 +19935,7 @@
    "url": "https://jud.co.kr/product/엘프-스카프-블라우스-2color/3080/category/25/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -22399,7 +22455,7 @@
    "url": "https://jud.co.kr/product/플리아-벨벳-미니-스커트/3079/category/26/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -24435,6 +24491,20 @@
   {
    "shop_id": "jud",
    "shop_name": "주드",
+   "product_no": 3086,
+   "name": "루에르 드레이프 셋업 [2color]",
+   "price": 85000,
+   "original_price": null,
+   "image": "https://jud.co.kr/web/product/medium/202612/14ae86a1b0c1cc2d41526b7fefb750ff.jpeg",
+   "url": "https://jud.co.kr/product/루에르-드레이프-셋업-2color/3086/category/27/display/1/",
+   "soldout": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "category": "기타"
+  },
+  {
+   "shop_id": "jud",
+   "shop_name": "주드",
    "product_no": 3078,
    "name": "(겨울데일리템) 센느 후리스 세트 [2color]",
    "price": 72000,
@@ -25801,7 +25871,7 @@
    "url": "https://stanst.kr/product/셀노아-기모-데님-커브드-팬츠/1052/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "하의"
   },
   {
@@ -25815,7 +25885,7 @@
    "url": "https://stanst.kr/product/케빈-피치-기모-반팔-티셔츠/1051/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "상의"
   },
   {
@@ -25829,7 +25899,7 @@
    "url": "https://stanst.kr/product/하즈-하이넥-니트-가디건/1050/category/57/display/1/",
    "soldout": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "category": "니트·가디건"
   },
   {
@@ -35211,20 +35281,6 @@
    "first_seen": null,
    "is_new": false,
    "category": "하의"
-  },
-  {
-   "shop_id": "stanst",
-   "shop_name": "스탠에스티",
-   "product_no": 333,
-   "name": "프리언 기모 체크 셔츠",
-   "price": 27400,
-   "original_price": null,
-   "image": "https://ecimg.cafe24img.com/pg1891b09090299003/stanst/web/product/medium/20251119/d1fbf14d904c161b022e8ae864340b1d.gif",
-   "url": "https://stanst.kr/product/프리언-기모-체크-셔츠/333/category/57/display/1/",
-   "soldout": true,
-   "first_seen": null,
-   "is_new": false,
-   "category": "상의"
   },
   {
    "shop_id": "stanst",
